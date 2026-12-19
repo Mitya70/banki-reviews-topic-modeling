@@ -1,0 +1,9 @@
+# данные (~108 МБ, лимит GitHub - 100 МиБ); скачиваются ноутбуком
+banki_responses.json.bz2
+*.part
+
+# локальное
+TASK.md
+__pycache__/
+.ipynb_checkpoints/
+.venv/
